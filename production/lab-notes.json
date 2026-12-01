@@ -2,6 +2,17 @@
   "description": "What Ridge and Rhett have been building lately. Newest first.",
   "entries": [
     {
+      "id": "tworlabs-multiplayer-v3",
+      "date": "2026-11-30",
+      "date_display": "Nov 30, 2026",
+      "who": "Dad",
+      "game": "TwoRLabs Multiplayer",
+      "version": "v3",
+      "title": "TwoRLabs Multiplayer v3 \u2014 Joining fixed",
+      "note": "Joining a room works now \u2014 the host answers every join right away instead of dropping retries.",
+      "play_url": "/games/tworlabs-multiplayer/v3/"
+    },
+    {
       "id": "tworlabs-multiplayer-v2",
       "date": "2026-11-30",
       "date_display": "Nov 30, 2026",
