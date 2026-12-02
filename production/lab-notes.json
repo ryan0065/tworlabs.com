@@ -2,6 +2,39 @@
   "description": "What Ridge and Rhett have been building lately. Newest first.",
   "entries": [
     {
+      "id": "hide-and-seek-v4",
+      "date": "2026-12-01",
+      "date_display": "Dec 1, 2026",
+      "who": "Rhett",
+      "game": "Hide and Seek",
+      "version": "v4",
+      "title": "Hide and Seek v4 \u2014 Online racing",
+      "note": "Race friends online in the warehouse, with emoji reactions after each race.",
+      "play_url": "/games/hide-and-seek/v4/"
+    },
+    {
+      "id": "sos-game-v3",
+      "date": "2026-12-01",
+      "date_display": "Dec 1, 2026",
+      "who": "Rhett",
+      "game": "SOS Game",
+      "version": "v3",
+      "title": "SOS Game v3 \u2014 Play online",
+      "note": "Play SOS online with a friend, with emoji reactions after each game.",
+      "play_url": "/games/sos-game/v3/"
+    },
+    {
+      "id": "boss-monster-tower-defense-v19",
+      "date": "2026-12-01",
+      "date_display": "Dec 1, 2026",
+      "who": "Rhett",
+      "game": "Boss Monster Tower Defense",
+      "version": "v19",
+      "title": "Boss Monster Tower Defense v19 \u2014 Co-op mode",
+      "note": "Team up with a friend in co-op, with emoji reactions after each match.",
+      "play_url": "/games/boss-monster-tower-defense/v19/"
+    },
+    {
       "id": "tworlabs-multiplayer-v3",
       "date": "2026-11-30",
       "date_display": "Nov 30, 2026",
