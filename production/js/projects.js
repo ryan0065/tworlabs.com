@@ -9,6 +9,8 @@
 
   // Educational games live in their own section instead of Games.
   var EDU_GAMES = { "Oklahoma Trivia": true, "Shepherd's Class": true };
+  // Superseded games hidden from Projects (their Lab Notes history stays).
+  var HIDDEN_GAMES = { "TwoRLabs Multiplayer": true };
   // Cache-bust a card image after its screenshot is retaken (e.g. ?v=2).
   var SHOT_VERSIONS = { "oklahoma-trivia": 3 };
   // Version override when a game is republished without a Lab Notes entry.
@@ -66,7 +68,7 @@
         if (ov) { e.version = ov.version; e.play_url = ov.play_url; }
         latest.push(e);
       });
-      var games = latest.filter(function (e) { return !STUDIO_GAMES[e.game] && !EDU_GAMES[e.game]; });
+      var games = latest.filter(function (e) { return !STUDIO_GAMES[e.game] && !EDU_GAMES[e.game] && !HIDDEN_GAMES[e.game]; });
       var studio = latest.filter(function (e) { return STUDIO_GAMES[e.game]; });
       var edu = latest.filter(function (e) { return EDU_GAMES[e.game]; });
       if (gamesList) render(gamesList, games);
