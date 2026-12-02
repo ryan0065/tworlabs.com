@@ -2,6 +2,39 @@
   "description": "What Ridge and Rhett have been building lately. Newest first.",
   "entries": [
     {
+      "id": "hide-and-seek-v6",
+      "date": "2026-12-02",
+      "date_display": "Dec 2, 2026",
+      "who": "Rhett",
+      "game": "Hide and Seek",
+      "version": "v6",
+      "title": "Hide and Seek v6 \u2014 Lobby only from the hub",
+      "note": "No more making a room inside the game \u2014 rooms are made only in the Multiplayer Lobby, and opening from the hub goes straight into the race lobby.",
+      "play_url": "/games/hide-and-seek/v6/"
+    },
+    {
+      "id": "sos-game-v5",
+      "date": "2026-12-02",
+      "date_display": "Dec 2, 2026",
+      "who": "Rhett",
+      "game": "SOS Game",
+      "version": "v5",
+      "title": "SOS Game v5 \u2014 Lobby only from the hub",
+      "note": "No more making a room inside the game \u2014 rooms are made only in the Multiplayer Lobby, and opening from the hub goes straight into the room lobby.",
+      "play_url": "/games/sos-game/v5/"
+    },
+    {
+      "id": "boss-monster-tower-defense-v21",
+      "date": "2026-12-02",
+      "date_display": "Dec 2, 2026",
+      "who": "Rhett",
+      "game": "Boss Monster Tower Defense",
+      "version": "v21",
+      "title": "Boss Monster Tower Defense v21 \u2014 Lobby only from the hub",
+      "note": "No more making a room inside the game \u2014 rooms are made only in the Multiplayer Lobby, and opening from the hub goes straight into the co-op lobby.",
+      "play_url": "/games/boss-monster-tower-defense/v21/"
+    },
+    {
       "id": "multiplayer-lobby-v1",
       "date": "2026-12-02",
       "date_display": "Dec 2, 2026",
