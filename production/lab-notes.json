@@ -2,6 +2,50 @@
   "description": "What Ridge and Rhett have been building lately. Newest first.",
   "entries": [
     {
+      "id": "multiplayer-lobby-v1",
+      "date": "2026-12-02",
+      "date_display": "Dec 2, 2026",
+      "who": "Rhett",
+      "game": "Multiplayer Lobby",
+      "version": "v1",
+      "title": "Multiplayer Lobby v1 \u2014 One lobby for all games",
+      "note": "Create a room once \u2014 the host picks the game and everyone follows in, then back to the same lobby for the next one.",
+      "play_url": "/games/multiplayer-lobby/v1/"
+    },
+    {
+      "id": "hide-and-seek-v5",
+      "date": "2026-12-02",
+      "date_display": "Dec 2, 2026",
+      "who": "Rhett",
+      "game": "Hide and Seek",
+      "version": "v5",
+      "title": "Hide and Seek v5 \u2014 Joins from the lobby",
+      "note": "Joins straight from the shared lobby, and Back to Lobby returns to it after each race.",
+      "play_url": "/games/hide-and-seek/v5/"
+    },
+    {
+      "id": "sos-game-v4",
+      "date": "2026-12-02",
+      "date_display": "Dec 2, 2026",
+      "who": "Rhett",
+      "game": "SOS Game",
+      "version": "v4",
+      "title": "SOS Game v4 \u2014 Joins from the lobby",
+      "note": "Joins straight from the shared lobby, and the script font is gone \u2014 all Times New Roman.",
+      "play_url": "/games/sos-game/v4/"
+    },
+    {
+      "id": "boss-monster-tower-defense-v20",
+      "date": "2026-12-02",
+      "date_display": "Dec 2, 2026",
+      "who": "Rhett",
+      "game": "Boss Monster Tower Defense",
+      "version": "v20",
+      "title": "Boss Monster Tower Defense v20 \u2014 Joins from the lobby",
+      "note": "Joins straight from the shared lobby, and Back to Lobby returns to it after each match.",
+      "play_url": "/games/boss-monster-tower-defense/v20/"
+    },
+    {
       "id": "hide-and-seek-v4",
       "date": "2026-12-01",
       "date_display": "Dec 1, 2026",
