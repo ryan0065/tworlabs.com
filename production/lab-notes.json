@@ -2,6 +2,17 @@
   "description": "What Ridge and Rhett have been building lately. Newest first.",
   "entries": [
     {
+      "id": "boss-monster-tower-defense-v22",
+      "date": "2026-12-06",
+      "date_display": "Dec 6, 2026",
+      "who": "Rhett",
+      "game": "Boss Monster Tower Defense",
+      "version": "v22",
+      "title": "Boss Monster Tower Defense v22 \u2014 Multiplayer fixes and marching monsters corrected",
+      "note": "Joining a room now keeps retrying with a Cancel button, and the marching monsters are back to the original look with Goblin Hop fixed.",
+      "play_url": "/games/boss-monster-tower-defense/v22/"
+    },
+    {
       "id": "hide-and-seek-v6",
       "date": "2026-12-02",
       "date_display": "Dec 2, 2026",
